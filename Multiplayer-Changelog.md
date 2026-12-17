@@ -1,6 +1,6 @@
 ![Changelogs Image](https://github.com/Kelthic/deadspace2/blob/main/images/changelog.png?raw=true)
 
-## Multiplayer Version 0.0.1.00
+## Multiplayer Version 0.0.1.0.0
 
 * Fixed incorrect model visual to unitologist teammates if player joined in mid-game
 * Localized and solved network trouble related to users with TUN VPN enabled
