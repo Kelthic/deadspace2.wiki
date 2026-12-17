@@ -1,1 +1,1 @@
-This wiki is intended for information related to the multiplayer mode in Dead Space 2
+![Changelogs Image](https://github.com/Kelthic/deadspace2/blob/main/images/changelog.png?raw=true)
